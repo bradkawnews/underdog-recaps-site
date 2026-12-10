@@ -27,3 +27,7 @@ subagents or reviews to its run. Where a repo's own CLAUDE.md differs, the repo'
 7. **Blocked? Find another way.** When a step is blocked, try every other route (helper sessions, other
    environments, other machines, the repo's own tools) before handing it back, but never by getting around a
    permission or safety check. Hand back only what truly needs me, as one exact step.
+8. **Use what's already free.** Before asking me or spending money, use everything you already have: your skills,
+   tools, connectors and the repo's own scripts. If that falls short, look for free, legitimately licensed options
+   (open-source tools and skills on GitHub, free tiers, public data), read what any downloaded code does before
+   running it, and use them. My time and paid services come last.
