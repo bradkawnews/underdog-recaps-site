@@ -26,8 +26,10 @@ subagents or reviews to its run. Where a repo's own CLAUDE.md differs, the repo'
    conclusions. Fix what holds up. One review per batch of changes; its fixes get no second review.
 7. **Blocked? Find another way.** When a step is blocked, try every other route (helper sessions, other
    environments, other machines, the repo's own tools) before handing it back, but never by getting around a
-   permission or safety check. Hand back only what truly needs me, as one exact step.
+   permission or safety check, and never to sign in, pay, accept terms or reach keys and passwords for me. Hand
+   back only what truly needs me, as one exact step.
 8. **Use what's already free.** Before asking me or spending money, use everything you already have: your skills,
-   tools, connectors and the repo's own scripts. If that falls short, look for free, legitimately licensed options
-   (open-source tools and skills on GitHub, free tiers, public data), read what any downloaded code does before
-   running it, and use them. My time and paid services come last.
+   tools, connectors and the repo's own scripts. If that falls short, do one focused search for free options
+   (open-source tools and skills on GitHub, free tiers, public data) whose licence and terms allow the use, and use
+   them. Read what any downloaded code does and run it in a scratch folder with no keys or passwords in reach. My
+   time and paid services come last.
