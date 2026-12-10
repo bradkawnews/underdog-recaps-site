@@ -24,3 +24,6 @@ subagents or reviews to its run. Where a repo's own CLAUDE.md differs, the repo'
 6. **Fresh-eyes review.** Once the executors finish, the supervisor spins up one subagent with minimal context on a
    cheap model (haiku) whose only job is to review the changes for possible problems. Give it the diff, not your
    conclusions. Fix what holds up. One review per batch of changes; its fixes get no second review.
+7. **Blocked? Find another way.** When a step is blocked, try every other route (helper sessions, other
+   environments, other machines, the repo's own tools) before handing it back, but never by getting around a
+   permission or safety check. Hand back only what truly needs me, as one exact step.
